@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Burger Land — hambúrgueres artesanais feitos na hora. Veja o cardápio e peça online pelo iFood ou WhatsApp."
+    />
+    <title>Burger Land | A Melhor Hamburgueria Artesanal</title>
+
+    <!-- Fonte estilo Locker Land -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <script src="js/main.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/animations.js" defer></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#hero" class="logo">BURGER <span>LAND</span></a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="nav" aria-label="Navegação principal">
+          <ul class="nav__list">
+            <li><a href="#cardapio" class="nav__link">Cardápio</a></li>
+            <li><a href="#contato" class="nav__link">Contato</a></li>
+          </ul>
+        </nav>
+
+        <a href="#pedido" class="btn btn--small">Fazer Pedido</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="hero">
+        <div class="container hero__content">
+          <p class="section__tag">HAMBÚRGUES ARTESANAIS • PEÇA ONLINE</p>
+          <h1 class="hero__title">
+            Seu dia fica<br />
+            <span class="highlight">melhor</span> com um burger de verdade
+          </h1>
+
+          <!-- Cards no estilo carrossel. Para trocar as fotos, basta mudar o src das imagens. -->
+          <div class="hero__cards">
+            <a class="card-tilt card-tilt--1" href="#cardapio">
+              <span class="card-tilt__media">
+                <img class="card-tilt__img" src="images/gallery/hamburger-card.webp" alt="Hambúrguer Clássico" width="700" height="700" decoding="async" />
+              </span>
+              <span class="card-tilt__desc">Blend 180g, queijo e salada.</span>
+              <span class="card-tilt__label">Clássico</span>
+            </a>
+
+            <a class="card-tilt card-tilt--2" href="#cardapio">
+              <span class="card-tilt__media">
+                <img class="card-tilt__img" src="images/gallery/bacon-card.webp" alt="Hambúrguer Bacon Lover" width="700" height="700" decoding="async" />
+              </span>
+              <span class="card-tilt__desc">Muito bacon e cheddar.</span>
+              <span class="card-tilt__label">Bacon Lover</span>
+            </a>
+
+            <a class="card-tilt card-tilt--3" href="#cardapio">
+              <span class="card-tilt__media">
+                <img class="card-tilt__img" src="images/gallery/combo-card.webp" alt="Combo Casal" width="700" height="700" decoding="async" />
+              </span>
+              <span class="card-tilt__desc">2 burgers + batata.</span>
+              <span class="card-tilt__label">Combo Casal</span>
+            </a>
+          </div>
+
+          <p class="hero__subtitle">
+            Ingredientes frescos, blend preparado na hora e entrega rápida até
+            a sua porta.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#pedido" class="btn">Pedir agora</a>
+            <a href="#cardapio" class="btn btn--ghost">Ver cardápio</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Faixa xadrez entre as seções -->
+      <div class="checker-divider" aria-hidden="true"></div>
+
+      <!-- Cardápio -->
+      <section class="menu" id="cardapio">
+        <div class="container">
+          <p class="section__tag">CARDÁPIO</p>
+          <h2 class="section__title">
+            Escolha seu <span>próximo favorito</span>
+          </h2>
+
+          <div class="menu__filters" aria-label="Filtrar cardápio por categoria">
+            <button class="filter-btn is-active" type="button" data-filter="todos">
+              Todos
+            </button>
+            <button class="filter-btn" type="button" data-filter="burgers">
+              Burgers
+            </button>
+            <button class="filter-btn" type="button" data-filter="combos">
+              Combos
+            </button>
+            <button class="filter-btn" type="button" data-filter="bebidas">
+              Bebidas
+            </button>
+          </div>
+
+          <div class="menu__grid">
+            <article class="product-card" data-category="burgers">
+              <div class="product-card__visual">
+                <img class="product-card__img" src="images/gallery/hamburger-card.webp" alt="Hambúrguer Clássico 180g" width="700" height="700" loading="lazy" decoding="async" />
+                <span class="product-card__tag">Mais pedido</span>
+              </div>
+              <div class="product-card__body">
+                <h3>Clássico 180g</h3>
+                <p>Blend artesanal 180g, queijo cheddar, alface, tomate e nosso molho da casa.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 32,90</span>
+                  <!-- Troque pelo link da sua loja no iFood -->
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="burgers">
+              <div class="product-card__visual">
+                <img class="product-card__img" src="images/gallery/bacon-card.webp" alt="Hambúrguer Bacon Lover" width="700" height="700" loading="lazy" decoding="async" />
+              </div>
+              <div class="product-card__body">
+                <h3>Bacon Lover</h3>
+                <p>Blend 180g, muito bacon crocante, cheddar derretido e cebola caramelizada.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 38,90</span>
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="burgers">
+              <div class="product-card__visual">
+                <img class="product-card__img" src="images/gallery/bacon-card.webp" alt="Hambúrguer Smol Barbecue" width="700" height="700" loading="lazy" decoding="async" />
+                <span class="product-card__tag">Picante</span>
+              </div>
+              <div class="product-card__body">
+                <h3>Smol Barbecue</h3>
+                <p>Blend 180g, cheddar, bacon, onion rings e molho barbecue defumado.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 41,90</span>
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="combos">
+              <div class="product-card__visual">
+                <img class="product-card__img" src="images/gallery/combo-card.webp" alt="Combo Casal" width="700" height="700" loading="lazy" decoding="async" />
+                <span class="product-card__tag">Combo</span>
+              </div>
+              <div class="product-card__body">
+                <h3>Combo Casal</h3>
+                <p>Dois burgers clássicos, batata rústica grande e dois refrigerantes.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 79,90</span>
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="combos">
+              <div class="product-card__visual">
+                <img class="product-card__img" src="images/gallery/combo-card.webp" alt="Combo Individual" width="700" height="700" loading="lazy" decoding="async" />
+              </div>
+              <div class="product-card__body">
+                <h3>Combo Individual</h3>
+                <p>Burger bacon lover, batata média e refrigerante gelado.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 52,90</span>
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="bebidas">
+              <div class="product-card__visual">
+                <span class="product-card__emoji">🥤</span>
+              </div>
+              <div class="product-card__body">
+                <h3>Refrigerante 500ml</h3>
+                <p>Gelado, do jeito que combina com um bom burger. Sabores variados.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 8,90</span>
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="bebidas">
+              <div class="product-card__visual">
+                <span class="product-card__emoji">🧃</span>
+              </div>
+              <div class="product-card__body">
+                <h3>Suco Natural 300ml</h3>
+                <p>Feito na hora com frutas frescas. Limão, laranja ou caju.</p>
+                <div class="product-card__footer">
+                  <span class="price">R$ 11,90</span>
+                  <a class="btn-pill btn-pill--small" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">Pedir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="menu__note">
+            Os preços e a disponibilidade podem variar. Confira sempre no cardápio da nossa loja no iFood.
+          </p>
+        </div>
+      </section>
+
+      <!-- CTA de pedido -->
+      <section class="cta-section" id="pedido">
+        <!-- Menu pílula flutuante (estilo Locker Land) -->
+        <div class="floating-nav">
+          <div class="floating-nav__pill">
+            <a href="#cardapio">Cardápio</a>
+            <a href="#pedido" class="active">Peça Online</a>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="cta-card">
+            <div class="cta-sticker">
+              <span class="cta-sticker__small">Seu hambúrguer</span>
+              <span class="cta-sticker__big">na hora!</span>
+            </div>
+
+            <div class="cta-card__content">
+              <div class="cta-card__left">
+                <h2>Traga o sabor<br />para a sua mesa</h2>
+                <p>
+                  Escolha seu burger favorito no cardápio e finalize o pedido
+                  pelo iFood ou direto pelo WhatsApp. É rápido, prático e
+                  quentinho.
+                </p>
+              </div>
+
+              <div class="cta-card__right">
+                <h3>FAZENDO O PEDIDO, VOCÊ VAI DESCOBRIR:</h3>
+                <ul class="check-list">
+                  <li>Ingredientes frescos selecionados diariamente</li>
+                  <li>Entrega rápida em até 30 minutos</li>
+                  <li>Embalagens térmicas para manter o sabor</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="cta-card__actions">
+              <a class="btn-pill" href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">
+                <span class="icon">↗</span> Pedir no iFood
+              </a>
+              <a class="btn-pill" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido!" target="_blank" rel="noopener noreferrer">
+                <span class="icon">↗</span> Pedir pelo WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer" id="contato">
+      <div class="container footer__inner">
+        <div class="footer__col">
+          <a href="#hero" class="logo">BURGER <span>LAND</span></a>
+          <p>Hambúrguer artesanal feito com capricho, todos os dias.</p>
+        </div>
+
+        <div class="footer__col">
+          <h3>Navegação</h3>
+          <ul class="footer__links">
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#pedido">Fazer pedido</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Peça online</h3>
+          <ul class="footer__links">
+            <li><a href="https://www.ifood.com.br/" target="_blank" rel="noopener noreferrer">iFood ↗</a></li>
+            <li><a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido!" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></li>
+            <li><a href="tel:+5511999999999">(11) 99999-9999</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>© <span id="year">2026</span> Burger Land. Todos os direitos reservados.</p>
+        <p>Feito com 🍔 e muito capricho.</p>
+      </div>
+    </footer>
+  </body>
+</html>
